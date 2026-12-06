@@ -1,0 +1,1 @@
+Bitcoin is at block 978959. BIP-360, Pay-to-Merkle-Root, is a draft and names no activation height.
